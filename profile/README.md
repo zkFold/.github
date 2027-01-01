@@ -8,6 +8,7 @@ zkFold is a blockchain and Web3 consulting company with deep expertise in protoc
 - Smart contracts
 - ZK applications
 - Wallet SDKs
+- Post-quantum cryptography migration
 
 ## Documentation
 
